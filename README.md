@@ -28,3 +28,15 @@ ProjectFlow is a portfolio project developed as part of my professional preparat
 ## Current Status
 
 Planning and initial setup.
+
+## Learning Objectives
+
+This project is being developed to demonstrate practical
+experience in:
+
+- Software development
+- Project management
+- Quality assurance
+- Database design
+- Agile methodologies
+- Technical documentation
